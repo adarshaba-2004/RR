@@ -1,0 +1,15 @@
+name<-readline(prompt="Enter your name:")
+age<-as.numeric(readline(prompt="Enter your age:"))
+address<-readline(prompt = "Enter your address:")
+city<-readline(prompt = "Enter your city:")
+state<-readline(prompt = "Enter your state:")
+
+cat("\nUser Details:\n") 
+cat("Name:",name, "\n") 
+cat("Age:",age, "\n") 
+cat("Address:",address, "\n")
+cat("City:",city, "\n") 
+cat("State:",state, "\n")  
+
+cat("\nR Varsion:\n")
+cat(R.version.string,"\n")
